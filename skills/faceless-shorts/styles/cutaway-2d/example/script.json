@@ -1,0 +1,25 @@
+{
+  "title": "Why You Never Climb Down After Them",
+  "voice": "am_michael",
+  "speed": 1.06,
+  "lead": 0.35,
+  "outro": 0.9,
+  "gap": 0.22,
+  "music": "tension",
+  "sources": [
+    "NIOSH / CDC Confined Space Hazard Guide (over 60 percent of confined-space fatalities are would-be rescuers entering without breathing gear)",
+    "OSHA Atmospheric Testing & Ventilation Standards for Manholes/Sewers (heavier toxic gases like hydrogen sulfide and CO2 displace oxygen at the bottom of vertical shafts)"
+  ],
+  "lines": [
+    { "text": "Two workers collapsed at the bottom of a manhole," },
+    { "text": "and when a passerby sprinted to climb down after them," },
+    { "text": "an older sweeper yanked him back by the collar." },
+    { "text": "The crowd thought he was heartless, until he grabbed a leaf blower and a plastic sleeve," },
+    { "text": "because the air down there was deadlier than it looked." },
+    { "text": "Heavy toxic gas pools quietly at the bottom like invisible water," },
+    { "text": "and one deep breath can knock a rescuer unconscious in seconds." },
+    { "text": "In fact, over sixty percent of manhole deaths are people trying to save someone else." },
+    { "text": "By forcing fresh air down the shaft, he pushed the trapped gas out," },
+    { "text": "clearing the chamber so firefighters could safely bring everyone back up." }
+  ]
+}

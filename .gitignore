@@ -1,0 +1,25 @@
+# OS & editor artifacts
+.DS_Store
+._*
+Thumbs.db
+
+# Python & environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Node & local renders
+node_modules/
+renders/
+review/
+_selftest/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+
+# Secrets / local config
+.env
+.env.*

@@ -1,0 +1,67 @@
+{
+ "duration": 41.135,
+ "voice": "am_michael",
+ "speed": 1.06,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Two workers collapsed at the bottom of a manhole,",
+   "start": 0.35,
+   "end": 2.9
+  },
+  {
+   "i": 1,
+   "text": "and when a passerby sprinted to climb down after them,",
+   "start": 3.4,
+   "end": 6.29
+  },
+  {
+   "i": 2,
+   "text": "an older sweeper yanked him back by the collar.",
+   "start": 6.73,
+   "end": 9.201
+  },
+  {
+   "i": 3,
+   "text": "The crowd thought he was heartless, until he grabbed a leaf blower and a plastic sleeve,",
+   "start": 9.421,
+   "end": 14.111
+  },
+  {
+   "i": 4,
+   "text": "because the air down there was deadlier than it looked.",
+   "start": 14.701,
+   "end": 17.439
+  },
+  {
+   "i": 5,
+   "text": "Heavy toxic gas pools quietly at the bottom like invisible water,",
+   "start": 17.659,
+   "end": 21.729
+  },
+  {
+   "i": 6,
+   "text": "and one deep breath can knock a rescuer unconscious in seconds.",
+   "start": 22.259,
+   "end": 26.136
+  },
+  {
+   "i": 7,
+   "text": "In fact, over sixty percent of manhole deaths are people trying to save someone else.",
+   "start": 26.356,
+   "end": 31.37
+  },
+  {
+   "i": 8,
+   "text": "By forcing fresh air down the shaft, he pushed the trapped gas out,",
+   "start": 31.59,
+   "end": 35.48
+  },
+  {
+   "i": 9,
+   "text": "clearing the chamber so firefighters could safely bring everyone back up.",
+   "start": 35.98,
+   "end": 40.015
+  }
+ ]
+}
